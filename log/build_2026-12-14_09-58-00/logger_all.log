@@ -1,0 +1,254 @@
+[0.174s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.174s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x70947bf45930>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x70947bf45240>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x70947bf45240>>, mixin_verb=('build',))
+[0.424s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.425s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rust/ros2_cartpole_control'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'colcon_meta'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extensions ['ros']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'ros'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extensions ['cmake', 'python']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'cmake'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'python'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extensions ['python_setup_py']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/README) by extension 'python_setup_py'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extensions ['ignore', 'ignore_ament_install']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extension 'ignore'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extension 'ignore_ament_install'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extensions ['colcon_pkg']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extension 'colcon_pkg'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extensions ['colcon_meta']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extension 'colcon_meta'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extensions ['ros']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_control) by extension 'ros'
+[0.449s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartpole_control' with type 'ros.ament_python' and name 'cartpole_control'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extensions ['ignore', 'ignore_ament_install']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extension 'ignore'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extension 'ignore_ament_install'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extensions ['colcon_pkg']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extension 'colcon_pkg'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extensions ['colcon_meta']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extension 'colcon_meta'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extensions ['ros']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_description) by extension 'ros'
+[0.450s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartpole_description' with type 'ros.ament_cmake' and name 'cartpole_description'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extensions ['ros']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartpole_gazebo) by extension 'ros'
+[0.451s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartpole_gazebo' with type 'ros.ament_cmake' and name 'cartpole_gazebo'
+[0.451s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.451s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.451s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.451s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.451s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.497s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/rust/ros2_cartpole_control/install
+[0.504s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[0.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'cmake_args' from command line to 'None'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'cmake_target' from command line to 'None'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.597s] DEBUG:colcon.colcon_core.verb:Building package 'cartpole_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rust/ros2_cartpole_control/build/cartpole_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rust/ros2_cartpole_control/install/cartpole_description', 'merge_install': False, 'path': '/home/rust/ros2_cartpole_control/src/cartpole_description', 'symlink_install': True, 'test_result_base': None}
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'cmake_args' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'cmake_target' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'cartpole_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.597s] DEBUG:colcon.colcon_core.verb:Building package 'cartpole_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rust/ros2_cartpole_control/build/cartpole_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rust/ros2_cartpole_control/install/cartpole_control', 'merge_install': False, 'path': '/home/rust/ros2_cartpole_control/src/cartpole_control', 'symlink_install': True, 'test_result_base': None}
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'cartpole_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.598s] DEBUG:colcon.colcon_core.verb:Building package 'cartpole_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rust/ros2_cartpole_control/build/cartpole_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rust/ros2_cartpole_control/install/cartpole_gazebo', 'merge_install': False, 'path': '/home/rust/ros2_cartpole_control/src/cartpole_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.598s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.599s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.600s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rust/ros2_cartpole_control/src/cartpole_description' with build type 'ament_cmake'
+[0.600s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rust/ros2_cartpole_control/src/cartpole_description'
+[0.604s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.604s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.604s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.625s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_description': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake /home/rust/ros2_cartpole_control/src/cartpole_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rust/ros2_cartpole_control/install/cartpole_description
+[1.964s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake /home/rust/ros2_cartpole_control/src/cartpole_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rust/ros2_cartpole_control/install/cartpole_description
+[1.969s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_description': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --build /home/rust/ros2_cartpole_control/build/cartpole_description -- -j12 -l12
+[2.078s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --build /home/rust/ros2_cartpole_control/build/cartpole_description -- -j12 -l12
+[2.100s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_description': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --install /home/rust/ros2_cartpole_control/build/cartpole_description
+[2.547s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartpole_description)
+[2.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --install /home/rust/ros2_cartpole_control/build/cartpole_description
+[2.552s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description' for CMake module files
+[2.554s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description' for CMake config files
+[2.555s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartpole_description', 'cmake_prefix_path')
+[2.555s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/hook/cmake_prefix_path.ps1'
+[2.556s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/hook/cmake_prefix_path.dsv'
+[2.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/hook/cmake_prefix_path.sh'
+[2.559s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/bin'
+[2.559s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/lib/pkgconfig/cartpole_description.pc'
+[2.559s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/lib/python3.10/site-packages'
+[2.559s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/bin'
+[2.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.ps1'
+[2.561s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.dsv'
+[2.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.sh'
+[2.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.bash'
+[2.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.zsh'
+[2.565s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rust/ros2_cartpole_control/install/cartpole_description/share/colcon-core/packages/cartpole_description)
+[2.566s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartpole_description)
+[2.566s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description' for CMake module files
+[2.568s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description' for CMake config files
+[2.568s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartpole_description', 'cmake_prefix_path')
+[2.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/hook/cmake_prefix_path.ps1'
+[2.569s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/hook/cmake_prefix_path.dsv'
+[2.571s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/hook/cmake_prefix_path.sh'
+[2.573s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/bin'
+[2.573s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/lib/pkgconfig/cartpole_description.pc'
+[2.574s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/lib/python3.10/site-packages'
+[2.574s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_description/bin'
+[2.575s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.ps1'
+[2.577s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.dsv'
+[2.578s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.sh'
+[2.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.bash'
+[2.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_description/share/cartpole_description/package.zsh'
+[2.581s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rust/ros2_cartpole_control/install/cartpole_description/share/colcon-core/packages/cartpole_description)
+[2.582s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rust/ros2_cartpole_control/src/cartpole_control' with build type 'ament_python'
+[2.582s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartpole_control', 'ament_prefix_path')
+[2.582s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_control/share/cartpole_control/hook/ament_prefix_path.ps1'
+[2.584s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rust/ros2_cartpole_control/install/cartpole_control/share/cartpole_control/hook/ament_prefix_path.dsv'
+[2.585s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_control/share/cartpole_control/hook/ament_prefix_path.sh'
+[2.586s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.586s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.595s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rust/ros2_cartpole_control/src/cartpole_gazebo' with build type 'ament_cmake'
+[2.595s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rust/ros2_cartpole_control/src/cartpole_gazebo'
+[2.596s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.596s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.035s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rust/ros2_cartpole_control/src/cartpole_control'
+[3.036s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.036s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.052s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake /home/rust/ros2_cartpole_control/src/cartpole_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rust/ros2_cartpole_control/install/cartpole_gazebo
+[3.629s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: clean, easy_install, bdist_dumb, install_egg_info, alias, install, egg_info, sdist, install_data, install_lib, upload_docs, upload, install_scripts, bdist_rpm, build, symlink_data, bdist, build_scripts, setopt, bdist_egg, dist_info, check, rotate, install_headers, test, register, build_clib, build_ext, develop, build_py, bdist_wheel, saveopts
+[4.079s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --always-copy, --zip-ok, --version, --local-snapshots-ok, --user, --script-dir, --site-dirs, --quiet, --dry-run, --multi-version, --egg-path, --index-url, --find-links, --no-user-cfg, --no-find-links, --uninstall, --verbose, --record, --prefix, --always-unzip, --no-deps, --install-layout, --build-directory, --exclude-scripts, --install-dir, --upgrade, --optimize, --editable, --help, --allow-hosts, --force-installation-into-system-dir
+[4.088s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_control': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description PYTHONPATH=/home/rust/ros2_cartpole_control/build/cartpole_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rust/ros2_cartpole_control/install/cartpole_control/lib/python3.10/site-packages:${PYTHONPATH} XAUTHLOCALHOSTNAME= /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rust/ros2_cartpole_control/build/cartpole_control/build --no-deps symlink_data
+[4.278s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo' returned '0': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake /home/rust/ros2_cartpole_control/src/cartpole_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rust/ros2_cartpole_control/install/cartpole_gazebo
+[4.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --build /home/rust/ros2_cartpole_control/build/cartpole_gazebo -- -j12 -l12
+[4.366s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo' returned '0': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --build /home/rust/ros2_cartpole_control/build/cartpole_gazebo -- -j12 -l12
+[4.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --install /home/rust/ros2_cartpole_control/build/cartpole_gazebo
+[4.771s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartpole_gazebo)
+[4.772s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo' for CMake module files
+[4.773s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo' returned '0': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --install /home/rust/ros2_cartpole_control/build/cartpole_gazebo
+[4.774s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo' for CMake config files
+[4.776s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartpole_gazebo', 'cmake_prefix_path')
+[4.776s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/hook/cmake_prefix_path.ps1'
+[4.777s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/hook/cmake_prefix_path.dsv'
+[4.778s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/hook/cmake_prefix_path.sh'
+[4.780s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/bin'
+[4.780s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/lib/pkgconfig/cartpole_gazebo.pc'
+[4.781s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/lib/python3.10/site-packages'
+[4.781s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/bin'
+[4.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.ps1'
+[4.784s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.dsv'
+[4.785s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.sh'
+[4.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.bash'
+[4.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.zsh'
+[4.787s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/colcon-core/packages/cartpole_gazebo)
+[4.788s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartpole_gazebo)
+[4.789s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo' for CMake module files
+[4.791s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo' for CMake config files
+[4.791s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartpole_gazebo', 'cmake_prefix_path')
+[4.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/hook/cmake_prefix_path.ps1'
+[4.793s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/hook/cmake_prefix_path.dsv'
+[4.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/hook/cmake_prefix_path.sh'
+[4.795s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/bin'
+[4.795s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/lib/pkgconfig/cartpole_gazebo.pc'
+[4.795s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/lib/python3.10/site-packages'
+[4.796s] Level 1:colcon.colcon_core.environment:checking '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/bin'
+[4.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.ps1'
+[4.797s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.dsv'
+[4.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.sh'
+[4.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.bash'
+[4.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.zsh'
+[4.801s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/colcon-core/packages/cartpole_gazebo)
+[4.883s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_control' returned '1': AMENT_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description PYTHONPATH=/home/rust/ros2_cartpole_control/build/cartpole_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rust/ros2_cartpole_control/install/cartpole_control/lib/python3.10/site-packages:${PYTHONPATH} XAUTHLOCALHOSTNAME= /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rust/ros2_cartpole_control/build/cartpole_control/build --no-deps symlink_data
+[4.893s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.893s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.893s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[4.894s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.912s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[4.912s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.912s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.912s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.918s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.918s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rust/ros2_cartpole_control/install/local_setup.ps1'
+[4.920s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rust/ros2_cartpole_control/install/_local_setup_util_ps1.py'
+[4.923s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rust/ros2_cartpole_control/install/setup.ps1'
+[4.925s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rust/ros2_cartpole_control/install/local_setup.sh'
+[4.926s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rust/ros2_cartpole_control/install/_local_setup_util_sh.py'
+[4.927s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rust/ros2_cartpole_control/install/setup.sh'
+[4.929s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rust/ros2_cartpole_control/install/local_setup.bash'
+[4.931s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rust/ros2_cartpole_control/install/setup.bash'
+[4.932s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rust/ros2_cartpole_control/install/local_setup.zsh'
+[4.934s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rust/ros2_cartpole_control/install/setup.zsh'

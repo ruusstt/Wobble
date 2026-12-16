@@ -1,0 +1,14 @@
+pid_controller:
+  ros__parameters:
+    use_sim_time: true
+    control_rate: 100.0
+    force_limit: 10.0
+    
+    kp_theta: 0.50
+    kd_theta: 1.20
+    ki_theta: 0.00
+
+    kp_x: 1.00
+    kd_x: 2.00
+  
+  

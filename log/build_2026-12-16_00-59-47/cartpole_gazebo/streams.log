@@ -1,0 +1,28 @@
+[0.455s] Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo': CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/home/rust/ros2_cartpole_control/install/cartpole_gazebo:/home/rust/ros2_cartpole_control/install/cartpole_control:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --build /home/rust/ros2_cartpole_control/build/cartpole_gazebo -- -j12 -l12
+[0.521s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.742s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.877s] -- Configuring done
+[0.890s] -- Generating done
+[0.899s] -- Build files have been written to: /home/rust/ros2_cartpole_control/build/cartpole_gazebo
+[0.964s] Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/home/rust/ros2_cartpole_control/install/cartpole_gazebo:/home/rust/ros2_cartpole_control/install/cartpole_control:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --build /home/rust/ros2_cartpole_control/build/cartpole_gazebo -- -j12 -l12
+[0.968s] Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo': CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/home/rust/ros2_cartpole_control/install/cartpole_gazebo:/home/rust/ros2_cartpole_control/install/cartpole_control:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --install /home/rust/ros2_cartpole_control/build/cartpole_gazebo
+[0.996s] -- Install configuration: ""
+[0.997s] -- Execute custom install script
+[0.998s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/launch/sim.launch.py
+[0.999s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/worlds/cartpole.world
+[1.000s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/ament_index/resource_index/package_run_dependencies/cartpole_gazebo
+[1.001s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/ament_index/resource_index/parent_prefix_path/cartpole_gazebo
+[1.002s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/environment/ament_prefix_path.sh
+[1.002s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/environment/ament_prefix_path.dsv
+[1.003s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/environment/path.sh
+[1.004s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/environment/path.dsv
+[1.004s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/local_setup.bash
+[1.005s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/local_setup.sh
+[1.006s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/local_setup.zsh
+[1.006s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/local_setup.dsv
+[1.007s] -- Symlinking: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.dsv
+[1.031s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/ament_index/resource_index/packages/cartpole_gazebo
+[1.032s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/cmake/cartpole_gazeboConfig.cmake
+[1.032s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/cmake/cartpole_gazeboConfig-version.cmake
+[1.033s] -- Up-to-date symlink: /home/rust/ros2_cartpole_control/install/cartpole_gazebo/share/cartpole_gazebo/package.xml
+[1.038s] Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/home/rust/ros2_cartpole_control/install/cartpole_gazebo:/home/rust/ros2_cartpole_control/install/cartpole_control:/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake --install /home/rust/ros2_cartpole_control/build/cartpole_gazebo

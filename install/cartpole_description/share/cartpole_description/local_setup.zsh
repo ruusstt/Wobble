@@ -1,0 +1,1 @@
+/home/rust/ros2_cartpole_control/build/cartpole_description/ament_cmake_environment_hooks/local_setup.zsh

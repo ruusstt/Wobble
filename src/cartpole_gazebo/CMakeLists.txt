@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.8)
+project(cartpole_gazebo)
+
+find_package(ament_cmake REQUIRED)
+
+# Copy launch files and the world into install/ so `ros2 launch` can find them.
+install(DIRECTORY launch worlds
+  DESTINATION share/${PROJECT_NAME})
+
+ament_package()

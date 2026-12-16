@@ -1,0 +1,2 @@
+package init file 'cartpole_control/__init__.py' not found (or not a regular file)
+error: can't copy '/home/rust/ros2_cartpole_control/build/cartpole_control/resource/cartpole_control': doesn't exist or not a regular file

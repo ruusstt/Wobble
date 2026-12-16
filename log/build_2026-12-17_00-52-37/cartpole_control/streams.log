@@ -1,0 +1,18 @@
+[3.446s] Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_control': CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/home/rust/ros2_cartpole_control/install/cartpole_gazebo PYTHONPATH=/home/rust/ros2_cartpole_control/build/cartpole_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rust/ros2_cartpole_control/install/cartpole_control/lib/python3.10/site-packages:${PYTHONPATH} XAUTHLOCALHOSTNAME= /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rust/ros2_cartpole_control/build/cartpole_control/build --no-deps symlink_data
+[4.612s] running develop
+[5.476s] running egg_info
+[5.476s] writing cartpole_control.egg-info/PKG-INFO
+[5.477s] writing dependency_links to cartpole_control.egg-info/dependency_links.txt
+[5.477s] writing entry points to cartpole_control.egg-info/entry_points.txt
+[5.477s] writing requirements to cartpole_control.egg-info/requires.txt
+[5.478s] writing top-level names to cartpole_control.egg-info/top_level.txt
+[5.483s] reading manifest file 'cartpole_control.egg-info/SOURCES.txt'
+[5.485s] writing manifest file 'cartpole_control.egg-info/SOURCES.txt'
+[5.490s] running build_ext
+[5.491s] Creating /home/rust/ros2_cartpole_control/install/cartpole_control/lib/python3.10/site-packages/cartpole-control.egg-link (link to .)
+[5.494s] Installing lqr_controller script to /home/rust/ros2_cartpole_control/install/cartpole_control/lib/cartpole_control
+[5.495s] Installing pid_controller script to /home/rust/ros2_cartpole_control/install/cartpole_control/lib/cartpole_control
+[5.496s] 
+[5.496s] Installed /home/rust/ros2_cartpole_control/build/cartpole_control
+[5.497s] running symlink_data
+[5.580s] Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_control' returned '0': CMAKE_PREFIX_PATH=/home/rust/ros2_cartpole_control/install/cartpole_description:/home/rust/ros2_cartpole_control/install/cartpole_gazebo PYTHONPATH=/home/rust/ros2_cartpole_control/build/cartpole_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rust/ros2_cartpole_control/install/cartpole_control/lib/python3.10/site-packages:${PYTHONPATH} XAUTHLOCALHOSTNAME= /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rust/ros2_cartpole_control/build/cartpole_control/build --no-deps symlink_data

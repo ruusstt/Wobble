@@ -1,0 +1,4 @@
+[console_scripts]
+lqr_controller = cartpole_control.lqr_controller:main
+pid_controller = cartpole_control.pid_controller:main
+

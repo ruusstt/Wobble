@@ -1,0 +1,1 @@
+/home/rust/ros2_cartpole_control/build/cartpole_description/ament_cmake_core/cartpole_descriptionConfig-version.cmake

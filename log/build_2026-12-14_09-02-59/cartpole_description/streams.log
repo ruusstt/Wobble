@@ -1,0 +1,4 @@
+[0.024s] Invoking command in '/home/rust/ros2_cartpole_control/build/cartpole_description': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake /home/rust/ros2_cartpole_control/src/cartpole_descrption -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rust/ros2_cartpole_control/install/cartpole_description
+[0.045s] [0mCMake Error: The source directory "/home/rust/ros2_cartpole_control/src/cartpole_descrption" does not appear to contain CMakeLists.txt.
+[0.045s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.047s] Invoked command in '/home/rust/ros2_cartpole_control/build/cartpole_description' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble XAUTHLOCALHOSTNAME= /usr/bin/cmake /home/rust/ros2_cartpole_control/src/cartpole_descrption -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rust/ros2_cartpole_control/install/cartpole_description
