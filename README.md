@@ -40,7 +40,9 @@ cartpole_ws/
 
 
 
-I created this ROS ws to try out some control techniques like pid lqr and mpc 
+Hello i have made this ROS workspace to practice different control techniques and to build an intuition for control systems and writing controllers and to also understad ros2
+apart from pid and lqr i also plan to try out mpc
+right now mpc feels too far fetched i have tried pid(well kinda) the pole balances but the cart drifts so its not perfect i'll do that then next up is lqr
 its a work in progress!!
 
 
